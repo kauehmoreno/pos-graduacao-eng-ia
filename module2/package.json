@@ -1,0 +1,27 @@
+{
+  "name": "module2",
+  "version": "1.0.0",
+  "description": "tensor flow neural network",
+  "keywords": [
+    "ia"
+  ],
+  "homepage": "https://github.com/kauehmoreno/pos-graduacao-eng-ia#readme",
+  "bugs": {
+    "url": "https://github.com/kauehmoreno/pos-graduacao-eng-ia/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+ssh://git@github.com/kauehmoreno/pos-graduacao-eng-ia.git"
+  },
+  "license": "ISC",
+  "author": "kauehmoreno",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "start": "node --no-warnings --watch index.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "dependencies": {
+    "@tensorflow/tfjs": "^4.22.0"
+  }
+}
